@@ -4,7 +4,7 @@ import { ArrowDown, ArrowRight, CakeSlice, Heart, Instagram, Menu, Sparkles } fr
 import './style.css';
 
 // Replace this with your number, including country code, without +, spaces, or dashes.
-const WHATSAPP_NUMBER = '916376930419';
+const WHATSAPP_NUMBER = '918238779932';
 const whatsappLink = (message = 'Hi! I would love to order a cake.') =>
   `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
 
@@ -18,7 +18,7 @@ function App() {
   return <>
     <header className="topbar">
       <a className="brand" href="#home" aria-label="Little Crumb Bakery home"><span className="brand-mark"><CakeSlice size={22} /></span><span>little crumb<span className="brand-sub">BAKERY & CAKE STUDIO</span></span></a>
-      <nav className="nav"><a href="#cakes">Our cake</a><a href="#story">Our story</a><a href="#order">How to order</a></nav>
+      <nav className="nav"><a href="#cakes">My cake</a><a href="#story">Our story</a><a href="#order">How to order</a></nav>
       <a className="nav-cta" href={whatsappLink('Hi! I would like to order a cake.')} target="_blank" rel="noreferrer">Order a cake <ArrowRight size={16}/></a>
       <a className="mobile-menu" href="#cakes" aria-label="Browse cakes"><Menu /></a>
     </header>
